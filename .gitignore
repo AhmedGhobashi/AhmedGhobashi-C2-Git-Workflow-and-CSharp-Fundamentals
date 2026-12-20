@@ -1,4 +1,10 @@
 bin/
 obj/
 .vs/
+<<<<<<< HEAD
 *.user
+=======
+.vscode/
+*.user
+*.suo
+>>>>>>> feature/net-sales
