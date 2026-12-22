@@ -103,7 +103,7 @@ if (isValid)
 
     //  Report 
     Console.WriteLine("==================================================");
-    Console.WriteLine("           MONTHLY COMPENSATION REPORT                    ");
+    Console.WriteLine("          MONTHLY SALES COMMISSION REPORT                    ");
     Console.WriteLine("==================================================");
     Console.WriteLine($"Employee Name          : {employeeName}");
     Console.WriteLine($"Basic Salary           : {basicSalary:N2} EGP");
@@ -119,12 +119,12 @@ if (isValid)
     Console.WriteLine($"Commission Rate        : {commissionRate * 100:0.##}%");
     Console.WriteLine($"Original Commission    : {originalCommission:N2} EGP");
     Console.WriteLine($"Commission Deduction   : {commissionDeduction:N2} EGP");
-    Console.WriteLine($"SALES COMMISSION REPORT       : {finalCommission:N2} EGP");
+    Console.WriteLine($"Final Commission       : {finalCommission:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($"Performance Bonus      : {performanceBonus:N2} EGP");
     Console.WriteLine("------------ bonus after stash pop up ------------");
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($" MONTHLY COMPENSATION REPORT     : {finalCompensation:N2} EGP");
+    Console.WriteLine($" Final Compensation     : {finalCompensation:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($"Performance Status     : {performanceStatus}");
     Console.WriteLine("--------------------------------------------------");
