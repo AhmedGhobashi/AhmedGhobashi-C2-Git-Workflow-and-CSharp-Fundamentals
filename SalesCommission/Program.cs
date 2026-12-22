@@ -86,7 +86,7 @@ if (isValid)
     decimal performanceBonus=0m;
 
     if (targetAchievement >= 120m && returnRate <= 10m){
-        performanceBonus = originalCommission * 0.20m;
+        performanceBonus = originalCommission * 0.30m;
     }
 
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
