@@ -108,7 +108,7 @@ if (isValid)
     Console.WriteLine($"Commission Rate        : {commissionRate * 100:0.##}%");
     Console.WriteLine($"Original Commission    : {originalCommission:N2} EGP");
     Console.WriteLine($"Commission Deduction   : {commissionDeduction:N2} EGP");
-    Console.WriteLine($"Final Commission       : {finalCommission:N2} EGP");
+    Console.WriteLine($"SALES COMMISSION REPORT       : {finalCommission:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($"Performance Bonus      : {performanceBonus:N2} EGP");
     Console.WriteLine("------------ bonus after stash pop up ------------");
