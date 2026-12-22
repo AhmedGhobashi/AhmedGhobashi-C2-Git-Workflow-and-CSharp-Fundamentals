@@ -14,6 +14,7 @@ if (basicSalary < 0)
 {
     isValid = false;
     errorMessage = "Error: Basic salary cannot be negative.";
+    //Console.WriteLine(errorMessage);    //just for testing like in my assignment :D
 }
 else if (grossSales < 0)
 {
@@ -29,4 +30,10 @@ else if (returnedProducts > grossSales)
 {
     isValid = false;
     errorMessage = "Error: Returned products value cannot exceed gross sales.";
+}
+
+else if (monthlyTarget <= 0)
+{
+    isValid = false;
+    errorMessage = "Error: Monthly target must be greater than zero.";
 }
