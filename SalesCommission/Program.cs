@@ -113,7 +113,7 @@ if (isValid)
     Console.WriteLine($"Performance Bonus      : {performanceBonus:N2} EGP");
     Console.WriteLine("------------ bonus after stash pop up ------------");
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Final Compensation     : {finalCompensation:N2} EGP");
+    Console.WriteLine($" MONTHLY COMPENSATION REPORT     : {finalCompensation:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
 
 
