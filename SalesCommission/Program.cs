@@ -89,7 +89,7 @@ if (isValid)
         performanceBonus = originalCommission * 0.20m;
     }
 
-    decimal finalCompensation = basicSalary + finalCommission + performanceBonus + q4Bonus;
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
     //adding the logic of rule 8
     string performanceStatus;
