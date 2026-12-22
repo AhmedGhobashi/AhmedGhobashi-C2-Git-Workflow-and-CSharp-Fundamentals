@@ -5,6 +5,9 @@ decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
+// bonus
+decimal q4Bonus = 3000m;
+
 // Validation
 bool isValid = true;
 string errorMessage = "";
@@ -86,7 +89,7 @@ if (isValid)
         performanceBonus = originalCommission * 0.20m;
     }
 
-    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus + q4Bonus;
 
     //adding the logic of rule 8
     string performanceStatus;
@@ -128,15 +131,9 @@ if (isValid)
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($"Performance Status     : {performanceStatus}");
     Console.WriteLine("--------------------------------------------------");
-
-
-
-
-
-
-
-
 }
+
+
 else
 {
     Console.WriteLine(errorMessage);
