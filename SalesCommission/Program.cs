@@ -15,6 +15,18 @@ if (isValid)
     decimal netSales = grossSales - returnedProducts;
     decimal targetAchievement = (netSales / monthlyTarget) * 100m;
 
+    decimal commissionRate;
+    if (targetAchievement < 50m){
+        commissionRate = 0m;}
+    else if (targetAchievement < 100m)
+        commissionRate = 0.02m;
+    else if (targetAchievement < 150m)
+        commissionRate = 0.05m;
+    else
+        commissionRate = 0.08m;
+
+    decimal originalCommission = netSales * commissionRate;
+
     //  the report
     Console.WriteLine(employeeName);
     Console.WriteLine(netSales);
