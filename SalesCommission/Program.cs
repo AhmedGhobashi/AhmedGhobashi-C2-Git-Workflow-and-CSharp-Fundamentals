@@ -88,6 +88,17 @@ if (isValid)
 
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
+    //adding the logic of rule 8
+    string performanceStatus;
+    if (targetAchievement >= 150m)
+        performanceStatus = "Outstanding";
+    else if (targetAchievement >= 100m)
+        performanceStatus = "Target Achieved";
+    else if (targetAchievement >= 50m)
+        performanceStatus = "Below Target";
+    else
+        performanceStatus = "Needs Improvement";
+
 
 
     //  Report 
@@ -115,6 +126,9 @@ if (isValid)
     Console.WriteLine("--------------------------------------------------");
     Console.WriteLine($" MONTHLY COMPENSATION REPORT     : {finalCompensation:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Performance Status     : {performanceStatus}");
+    Console.WriteLine("--------------------------------------------------");
+
 
 
 
