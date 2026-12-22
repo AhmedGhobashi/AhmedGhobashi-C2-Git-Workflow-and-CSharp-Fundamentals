@@ -40,7 +40,7 @@ else if (monthlyTarget <= 0)
 
 if (isValid)
 {
-    // net sales lgic
+    // net sales lgic calculation
     decimal netSales = grossSales - returnedProducts;
     decimal targetAchievement = (netSales / monthlyTarget) * 100m;
 
@@ -56,7 +56,16 @@ if (isValid)
 
     decimal originalCommission = netSales * commissionRate;
     // Return policy calculations (Task 4 - Part B)
-    decimal returnRate = (returnedProducts / grossSales) * 100m;
+    decimal returnRate;
+    if (grossSales == 0)
+    {
+        returnRate = 0m; // Avoid division by zero
+    }
+    else
+    {
+        returnRate = (returnedProducts / grossSales) * 100m;
+    }
+
 
     decimal commissionDeduction;
     if (returnRate > 10m)
