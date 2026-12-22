@@ -55,6 +55,20 @@ if (isValid)
         commissionRate = 0.08m;
 
     decimal originalCommission = netSales * commissionRate;
+    // Return policy calculations (Task 4 - Part B)
+    decimal returnRate = (returnedProducts / grossSales) * 100m;
+
+    decimal commissionDeduction;
+    if (returnRate > 10m)
+    {
+        commissionDeduction = originalCommission * 0.50m;
+    }
+    else
+    {
+        commissionDeduction = 0m;
+    }
+
+    decimal finalCommission = originalCommission - commissionDeduction;
 
     //  Report 
     Console.WriteLine(employeeName);
