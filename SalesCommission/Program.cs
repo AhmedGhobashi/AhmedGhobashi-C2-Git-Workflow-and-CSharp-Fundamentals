@@ -13,6 +13,7 @@ if (isValid)
 {
     // net sales lgic
     decimal netSales = grossSales - returnedProducts;
+    decimal targetAchievement = (netSales / monthlyTarget) * 100m;
 
     //  the report
     Console.WriteLine(employeeName);
