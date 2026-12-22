@@ -5,21 +5,28 @@ decimal grossSales = 210000m;
 decimal returnedProducts = 6000m;
 decimal monthlyTarget = 120000m;
 
-// valiating variables
+// Validation
 bool isValid = true;
 string errorMessage = "";
 
-if (isValid)
-{
-    // net sales lgic
-    decimal netSales = grossSales - returnedProducts;
 
-    //  the report
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
+if (basicSalary < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Basic salary cannot be negative.";
 }
-else
-{   
-    // the error msg
-    Console.WriteLine(errorMessage);
+else if (grossSales < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Gross sales cannot be negative.";
+}
+else if (returnedProducts < 0)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot be negative.";
+}
+else if (returnedProducts > grossSales)
+{
+    isValid = false;
+    errorMessage = "Error: Returned products value cannot exceed gross sales.";
 }
