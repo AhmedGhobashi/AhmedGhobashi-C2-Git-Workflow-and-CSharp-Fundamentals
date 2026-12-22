@@ -79,6 +79,17 @@ if (isValid)
 
     decimal finalCommission = originalCommission - commissionDeduction;
 
+    // for feature bonus branch
+    decimal performanceBonus=0m;
+
+    if (targetAchievement >= 120m && returnRate <= 10m){
+        performanceBonus = originalCommission * 0.20m;
+    }
+
+    decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+
+
+
     //  Report 
     Console.WriteLine("==================================================");
     Console.WriteLine("          MONTHLY SALES COMPENSATION REPORT                    ");
@@ -99,6 +110,17 @@ if (isValid)
     Console.WriteLine($"Commission Deduction   : {commissionDeduction:N2} EGP");
     Console.WriteLine($"Final Commission       : {finalCommission:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Performance Bonus      : {performanceBonus:N2} EGP");
+    Console.WriteLine("------------ bonus after stash pop up ------------");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Final Compensation     : {finalCompensation:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
+
+
+
+
+
+
 
 }
 else
